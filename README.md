@@ -10,7 +10,7 @@ I'm a software engineer at Morgan Stanley in São Paulo, where I build software 
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: my code runs better when I play epic movie soundtracks in the background. I'm convinced it's trying to keep up with the drama.
 
-## Selected work
+## Stuff I built
 
 | Project | What it does | Built with |
 |---|---|---|
