@@ -10,7 +10,7 @@ Software Engineer in São Paulo — building AI agents, reliable backend systems
 #### Selected Work
 - **[gabriolina.com](https://gabriolina.com)** (`gabriosilva.github.io`) — Personal website, field notes, and small interactive web experiments (Next.js / TypeScript).
 - **STAG** *(Adapta AI Challenge 2025 — 1st place)* — Multi-agent QA & browser automation platform built with Google ADK, `browser-use`, Playwright, FastAPI, and real-time execution streaming.
-- **Production WhatsApp AI Agent Backend** — Multi-agent nutrition & meal-planning engine using LangGraph (PostgreSQL checkpointing), `pgvector` RAG, PuLP linear programming optimization, Langfuse observability, and Stripe.
+- **[nutri-agent-engine](https://github.com/gabriosilva/nutri-agent-engine)** — Production WhatsApp AI nutrition assistant backend (~100 users over a year, co-built with a friend) using LangGraph (PostgreSQL checkpointing), `pgvector` RAG, PuLP linear programming optimization, Langfuse observability, and Stripe.
 - **[greenhouse-iot-esp32](https://github.com/gabriosilva/greenhouse-iot-esp32)** — End-to-end ESP32 (C++) greenhouse telemetry hardware, pinned-CA TLS, async local AP provisioning, and alert backend (Inteli × Gerdau).
 
 #### Stack
